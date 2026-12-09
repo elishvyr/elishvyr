@@ -1,65 +1,79 @@
 <div align="center">
 
 
-─── ･ ｡ﾟ☆: .☽ . :☆ﾟ. ───
+✦　　☾　　✧　　☄　　✦
 
 
-# 𝑵𝒂𝒔𝒉 𝑬𝒍𝒊𝒔𝒆
+<h1> NASH ELISE </h1>
 
 
-@elishvyr · Developer in progress
+<code>@elishvyr</code>
 
 
-# 𓃹
+<p>Developer in progress | SENAI</p>
 
 
-Between lines of code and endless possibilities.
+<p><i>Em algum lugar entre códigos e alinhamentos milenares.</i></p>
+
+
+<h2>🐇</h2>
+
+
+━━━━━━━━━━━━━━━
 
 
 </div>
 
 
----
+## ☾ 01. Meu universo
 
 
-## 01. ୨ৎ About me
+Olá! Sou Nash Elise, estudante de Programação
+de Sistemas de Informação pelo SENAI.
 
 
-Estudante de Programação de Sistemas de Informação,
-interessado em desenvolvimento web, automação e
-tecnologia.
-
-
-Explorando o universo da programação,
-um código de cada vez.
-yaml
-name: Nash Elise
-username: elishvyr
-education: SENAI
-interests:
-  - Web Development
-  - Technology
-  - Automation
-  - Rabbits
-status: learning...
+Tenho interesse em desenvolvimento web,
+automação e tecnologia. Estou construindo
+meu próprio universo através da programação.
+text
+Nash.exe
+│
+├── Programação
+├── Desenvolvimento Web
+├── Automação
+├── Coelhos
+├── Jão
+└── Universo SUPER
 
 
 ---
 
 
-## 02. ୨ৎ My skills
+## ✦ 02. Tecnologias
 
 
 <div align="center">
 
 
-HTML5 · CSS3 · JavaScript
+<img src="https://img.shields.io/badge/HTML5-38282E?style=for-the-badge&logo=html5&logoColor=white"/>
 
 
-Arduino · Google Apps Script
+<img src="https://img.shields.io/badge/CSS3-38282E?style=for-the-badge&logo=css3&logoColor=white"/>
 
 
-GitHub · Visual Studio Code
+<img src="https://img.shields.io/badge/JavaScript-38282E?style=for-the-badge&logo=javascript&logoColor=white"/>
+
+
+<img src="https://img.shields.io/badge/Arduino-38282E?style=for-the-badge&logo=arduino&logoColor=white"/>
+
+
+<img src="https://img.shields.io/badge/Apps_Script-38282E?style=for-the-badge&logo=google&logoColor=white"/>
+
+
+<img src="https://img.shields.io/badge/VS_Code-38282E?style=for-the-badge"/>
+
+
+<img src="https://img.shields.io/badge/GitHub-38282E?style=for-the-badge&logo=github&logoColor=white"/>
 
 
 </div>
@@ -68,54 +82,76 @@ GitHub · Visual Studio Code
 ---
 
 
-## 03. ୨ৎ My projects
+## ☄ 03. Meus projetos
 
 
-### 𐙚 Biblioteca Escolar
-
-
-Sistema de gerenciamento de acervo,
-doações, empréstimos e devoluções.
-
-
-HTML CSS JavaScript Apps Script
-
-
-### 𐙚 Triagem 4.0
-
-
-Projeto de automação industrial voltado
-à organização e triagem de mercadorias.
-
-
-Arduino RFID Automation
+| Projeto | Descrição |
+| :--- | :--- |
+| 📚 Biblioteca Escolar | Gerenciamento de acervo, doações, empréstimos e devoluções. |
+| ⚙️ Triagem 4.0 | Automação industrial e organização de mercadorias. |
+| 💻 SENAI | Atividades e projetos de programação. |
 
 
 ---
 
 
-## 04. ୨ৎ My goals
+## ♫ 04. Meu universo musical
+
+
+<div align="center">
+
+
+<h3>Alinhamento Milenar</h3>
+
+
+<p>Jão — SUPER</p>
+
+
+━━━━━━●────────
+
+
+Ⅰ◀　　Ⅱ　　▶Ⅰ
+
+
+<p><i>Programando enquanto escuto Jão.</i></p>
+
+
+</div>
+
+
+ LOBOS ・ ANTI-HERÓI ・ PIRATA ・ SUPER
+
+
+---
+
+
+## ☆ 05. Minha jornada
 
 
 [x] Desenvolver meu primeiro sistema
-[x] Participar de projetos de tecnologia
+[x] Participar de projetos de automação
+[x] Explorar o desenvolvimento web
 [ ] Aprender novas linguagens
-[ ] Desenvolver novos sistemas
-[ ] Construir minha carreira na programação
+[ ] Construir minha carreira profissional
 
 
 ---
 
 
-## 05. ୨ৎ Find me
+## ♡ 06. Conecte-se comigo
 
 
 <div align="center">
 
 
-[GitHub](https://github.com/elishvyr)
-・
-[My repositories](https://github.com/elishvyr?tab=repositories)
+<a href="https://github.com/elishvyr">
+<img src="https://img.shields.io/badge/GitHub-38282E?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+
+<a href="https://github.com/elishvyr?tab=repositories">
+<img src="https://img.shields.io/badge/Meus_repositórios-38282E?style=for-the-badge"/>
+</a>
 
 
 </div>
@@ -127,16 +163,20 @@ Arduino RFID Automation
 <div align="center">
 
 
-𓃹
+✦　　☾　　✧
 
 
-Creating my own universe through code.
+<p><i>Nem todo universo é feito de estrelas.
+O meu também é feito de códigos.</i></p>
 
 
-**© elishvyr · 2026**
+🐇
 
 
-─── ･ ｡ﾟ☆: .☽ . :☆ﾟ. ───
+<sub>Made by elishvyr ♡</sub>
+
+
+━━━━━━━━━━━━━━━
 
 
 </div>
